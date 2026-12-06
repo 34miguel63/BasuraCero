@@ -1,0 +1,6 @@
+name = "basuracero-backend"
+main = "src/index.ts"
+compatibility_date = "2026-12-07"
+
+[vars]
+# Las variables de entorno se inyectarán desde el archivo .env o el dashboard de Cloudflare

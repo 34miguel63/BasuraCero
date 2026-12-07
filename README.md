@@ -5,7 +5,7 @@ Plataforma web y aplicación móvil ligera (PWA) para facilitar el acceso a info
 > **Estado:** Fase de prototipado y desarrollo inicial. Proyecto académico de la Universidad de Oriente (Curso 2026–2027).
 
 ## 🎯 Problema que resuelve
-Las personas no saben cuándo pasará el camión de la basura, no tienen una vía confiable para solicitar la recolección cuando el contenedor está desbordado y no saben dónde reportar un micro-vertedero. Esto genera insalubridad, estrés, pérdida de tiempo y riesgos sanitarios.
+Las personas no saben cuándo pasará el camión de la basura por su zona, no tienen una vía confiable para solicitar la recolección cuando el contenedor está desbordado y no saben dónde reportar un micro-vertedero. Esto genera insalubridad, estrés, pérdida de tiempo y riesgos sanitarios.
 
 ## 🚀 Tecnologías
 | Capa | Tecnología |
